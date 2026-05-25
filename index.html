@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>CRUD Data Siswa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Data Siswa</h1>
+
+    <form id="studentForm">
+      <input type="text" id="student_id" placeholder="ID Siswa" required>
+      <input type="text" id="name" placeholder="Nama Lengkap" required>
+      <input type="text" id="class" placeholder="Kelas" required>
+      <input type="number" id="age" placeholder="Umur" required>
+      <button type="submit">Simpan</button>
+    </form>
+
+    <table id="studentsTable">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Nama</th>
+          <th>Kelas</th>
+          <th>Umur</th>
+          <th>Aksi</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- Data akan diisi dari JavaScript -->
+      </tbody>
+    </table>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
